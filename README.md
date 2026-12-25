@@ -1,7 +1,7 @@
 # When Does Interaction Help Distributed Mean Estimation? A Sharp Communication Phase Diagram
 
-When does communication between rounds reduce the number of clients needed to estimate a high-dimensional mean with a limited number of bits per client? We characterize minimax sample complexity under bounded directional moments of order greater than one. With one bit per vector, fixed encoders attain the optimal order without feedback. With more bits, interaction can improve the rate specifically at moment order two.
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/when-does-interaction-help-distributed-mean-estimation-a-sharp-communication-phase-diagram.html) | [DOI](https://doi.org/10.5281/zenodo.25627449)
 
-[Read the paper](main.pdf) · [Abstract](https://andotheror.github.io/p/when-does-interaction-help-distributed-mean-estimation-a-sharp-communication-phase-diagram.html) · [DOI: 10.5281/zenodo.25545032](https://doi.org/10.5281/zenodo.25545032)
+When does interaction reduce communication for distributed mean estimation under directional moment bounds? A single bit per vector admits order-optimal noninteractive estimation. With larger messages the bounded covariance case exhibits a separation between fixed encoders and sequential protocols.
 
-Topics: distributed statistics, communication complexity, interactive protocols, mean estimation, heavy tails.
+Keywords: distributed mean estimation, communication complexity, interactive protocols, bounded covariance
